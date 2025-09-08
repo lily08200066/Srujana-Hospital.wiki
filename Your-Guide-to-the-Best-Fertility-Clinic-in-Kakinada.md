@@ -2,8 +2,7 @@ For couples dreaming of parenthood, finding a reliable Fertility center in Andhr
 
  
 
-https://jpcdn.it/img/small/4e60a4826b583779652c9e566af27103.jpg
-
+![alt](https://jpcdn.it/img/small/4e60a4826b583779652c9e566af27103.jpg)
 **## Why Choose Srujana as Your Fertility Center in Andhra Pradesh?**
 
 Positioned right in the heart of Kakinada, Srujana Hospital has, over the years, become a byword for fertility treatments in Andhra Pradesh. Generally, couples struggling with infertility find hope here because the hospital is not just a clinic; it is genuinely a care hub. At Srujana, the [Best Fertility Clinic in Kakinada](https://srujanahospital.com/ivf-et/), a perfect blend of cutting-edge technology with a human touch in medical care is the trademark.
